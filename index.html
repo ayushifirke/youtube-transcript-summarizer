@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Transcript Summarizer</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon"> 
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        
+        <div class="logo">KAR</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="/help">Help</a></li>
+        </ul>
+    </nav>
+    <br>
+
+      <!-- Main Content -->
+      <div class="dashboard">
+        <header>
+            <h1>YouTube Transcript Summarizer</h1>
+            <p>Get YouTube Transcript Summary in Just One Click!!!</p>
+        </header>
+
+        <div class="input-box">
+            <div class="inner-box">
+                <input type="text" id="youtube-url" placeholder="Paste a YouTube URL here">
+            </div>
+            <button id="generate-summary">Generate Summary</button>
+        </div>
+        
+        <!-- Summary text box (hidden initially) -->
+        <div id="summary-box" style="display: none;">
+            <h2 id="summ">Summary:</h2>
+            <br>
+            <textarea id="summary-text" rows="7" cols="100"></textarea>
+            <!-- Download buttons -->
+            <div class="download-buttons" style="margin-top: 10px;">
+                <button id="download-text" class="download-button" style="margin-right: 10px;">Download as Text</button>
+                <button id="download-pdf" class="download-button">Download as PDF</button>
+            </div>
+
+        </div>
+  
+    </div>
+
+    <!-- Feedback Section -->
+    <section class="feedback">
+        <h3>Feedback</h3>
+        <p>Have suggestions or need assistance? We would love to hear from you!</p>
+        <a href="https://forms.gle/Jeaz8ezV76nsVe8f7" target="_blank" class="feedback-button">Submit Feedback Here</a>
+    </section>
+    <br><br>
+
+    <!-- Instructions Section -->
+    <section class="instructions">
+        <h3>How to use our summarizer?</h3>
+        <p>You can easily use the YouTube transcript summarizer with just 3 simple steps.</p>
+        <div class="steps-container">
+            <div class="step-box">
+                <h4>Step 1</h4>
+                <p>Copy the URL of the YouTube video that you want summarized.</p>
+            </div>
+            <div class="step-box">
+                <h4>Step 2</h4>
+                <p>Paste the copied URL into the input field provided above.</p>
+            </div>
+            <div class="step-box">
+                <h4>Step 3</h4>
+                <p>Click the "Generate Summary" button, and wait for the summarized content to appear!</p>
+            </div>
+        </div>
+        <br><br><br>
+        <h3>Use Cases for Different Roles...</h3>
+        <p>Made for students, researchers & YouTuber minds of all kinds.</p>
+        <div class="steps-container">
+            <div class="step-box">
+                <h4>For Students</h4>
+                <p>Stay ahead with your studies by efficiently summarizing lectures and tutorials from YouTube videos.</p>
+            </div>
+            <div class="step-box">
+                <h4>For Professionals</h4>
+                <p>Quickly grasp the key points of industry talks, conferences, and webinars with YouTube summarizer.</p>
+            </div>
+            <div class="step-box">
+                <h4>For Researchers</h4>
+                <p>Use the KAR summary tool to efficiently explore and digest a vast collection of YouTube video materials.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 KAR - All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f8fc;
+    color: #333;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #ff5c5c;
+    color: white;
+    height: 53px;
+}
+
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
+}
+
+/* Main Container */
+.dashboard {
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #ff5c5c;
+    margin-bottom: 15px;
+}
+
+header p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* Input Box Styling */
+.input-box {
+    margin: 20px 0;
+    display: flex;
+    align-items: center; /* Center items vertically */
+    padding: 10px; /* Increased padding for more space */
+    border: 2px dashed #ccc; /* Dashed border */
+    border-radius: 5px; /* Rounded corners */
+    height: 62px; /* Increased height */
+}
+
+/* Inner box styling */
+.inner-box {
+    flex-grow: 1; /* Allows the inner box to take remaining space */
+    background-color: white; /* White background for inner box */
+    border-radius: 5px; /* Rounded corners */
+    padding: 2px; /* Padding inside the inner box */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for better visibility */
+    margin-right: 50px; /* Space between inner box and button */
+    border: 1px solid red; /* Temporary border for visibility */
+}
+
+/* Input field styling */
+#youtube-url {
+    width: 100%; /* Fill the inner box */
+    border: none; /* Remove border to keep it clean */
+    outline: none; /* Remove outline on focus */
+    font-size: 1em;
+    padding: 8px; /* Ensure there's enough padding */
+}
+
+/* Button Styling */
+#generate-summary {
+    padding: 12px 20px; /* Increased padding for larger button */
+    border: none;
+    background-color: #ff5c5c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    height: 115%; /* Match height with input box */
+    font-size: 0.9em; /* Change this value to adjust the font size */
+}
+
+#generate-summary:hover {
+    background-color: #ff3333;
+}
+
+/* Summary Box Styling */
+#summary-box {
+    background-color: rgba(255, 204, 204, 0.8);
+    border: 2px solid rgb(226, 30, 30);
+    border-radius: 8px;
+    padding: 20px;
+    width: 50vw;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#summary-text {
+    width: 100%;
+    height: 200px;
+    border: 1px solid rgb(226, 30, 30);
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 16px;
+    resize: none;
+}
+
+/* Text Area Focus Effect */
+#summary-text:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+/* Instructions Section */
+.instructions {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.instructions h3 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.step-box {
+    flex-basis: 30%;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    margin: 10px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.step-box h4 {
+    color: #ff5c5c;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.step-box p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.step-box:hover {
+    background-color: #f7eaea;
+}
+
+/* Feedback Section */
+.feedback {
+    margin: 50px 0;
+    text-align: center;
+}
+
+.feedback h3 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.feedback p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.feedback-button {
+    background-color: #ff5c5c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-button:hover {
+    background-color: #ff3333;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #ff5c5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 1em;
+}
+
+/* Center text alignment for help and auth containers */
+.help-container, .auth-container, .dashboard {
+    text-align: center; /* Center align text */
+}
+
+/* Optional: Additional styling for buttons in centered containers */
+.help-container .email-btn, .auth-btn, #generate-summary, .feedback-button {
+    display: inline-block; /* Make buttons inline-block */
+    margin: 20px auto; /* Center button with margin */
+}
+/* //Download buttons */
+/* Download Button Styling */
+.download-button {
+    padding: 12px 20px; /* Same padding for consistency */
+    border: 2px solid darkred; /* Dark red border */
+    background-color: lightcoral; /* Light red background */
+    color: black; /* Black text color */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: darksalmon; /* Slightly darker on hover */
+}
